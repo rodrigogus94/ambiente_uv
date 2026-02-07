@@ -11,6 +11,12 @@ Eu explico passo a passo como montar esse ambiente moderno nos vídeos abaixo:
 
 ---
 
+## Créditos
+
+Este projeto e a documentação aqui presente foram baseados nos tutoriais do **Professor Otávio Miranda**. Os vídeos listados acima fazem parte da série *Ambiente Python Moderno* e são de autoria dele. Agradecimentos ao professor por compartilhar esse conteúdo de forma didática e acessível.
+
+---
+
 ## Sobre
 
 Este projeto serve como um esqueleto moderno para projetos Python utilizando:
